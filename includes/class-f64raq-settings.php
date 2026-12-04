@@ -182,6 +182,5 @@ class F64RAQ_Settings extends WC_Settings_Page {
 		 * Fires after settings are saved (nonce and capability already checked).
 		 */
 		do_action( 'f64raq_save_settings' );
-		WC_Admin_Settings::add_message( __( 'Your settings have been saved.', 'fusion64-product-quote-requests' ) );
 	}
 }

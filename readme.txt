@@ -1,10 +1,10 @@
-=== Fusion64 Product Quote Requests for WooCommerce ===
+=== Product Quote Requests for WooCommerce – Zeejay Studio ===
 Contributors: zeejay90
 Tags: request a quote, quote, b2b, wholesale, hide price
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Add a "Request a quote" button to WooCommerce products. Shoppers send a quote li
 
 == Description ==
 
-Some products don't have a fixed price: bulk orders, wholesale buyers, custom sizes, trade customers. Fusion64 Product Quote Requests lets shoppers collect several products in a quote list and send it to you with their details.
+Some products don't have a fixed price: bulk orders, wholesale buyers, custom sizes, trade customers. Product Quote Requests lets shoppers collect several products in a quote list and send it to you with their details.
 
 Each request is saved as a normal WooCommerce order with the status **Quote requested**, so there is nothing new to learn. Open it, change the prices, add shipping if needed, and choose **Send quote to customer**. The customer gets the standard WooCommerce invoice email with a link to pay online.
 
@@ -76,6 +76,11 @@ Create a page with the shortcode `[f64raq_quote]` and select it under WooCommerc
 3. A quote request in WooCommerce > Orders, ready to price and send.
 
 == Changelog ==
+
+= 1.0.1 =
+* New plugin name: Product Quote Requests for WooCommerce.
+* The plugin is now published by Zeejay Studio (same author account, settings and support).
+* Fixed: "Your settings have been saved" showed twice.
 
 = 1.0.0 =
 * First release.

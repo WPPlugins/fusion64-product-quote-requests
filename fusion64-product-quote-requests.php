@@ -1,14 +1,14 @@
 <?php
 /**
- * Plugin Name:       Fusion64 Product Quote Requests for WooCommerce
- * Plugin URI:        https://fusion64.com/woocommerce-plugins
+ * Plugin Name:       Product Quote Requests for WooCommerce – Zeejay Studio
+ * Plugin URI:        https://wordpress.org/plugins/fusion64-product-quote-requests/
  * Description:       Add a "Request a quote" button to WooCommerce products. Shoppers collect products in a quote list and send it; you set the prices and send back a payment link.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
- * Author:            Fusion64
- * Author URI:        https://fusion64.com
+ * Author:            Zeejay Studio
+ * Author URI:        https://profiles.wordpress.org/zeejay90/
  * License:           GPLv2 or later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       fusion64-product-quote-requests
@@ -20,7 +20,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'F64RAQ_VERSION', '1.0.0' );
+define( 'F64RAQ_VERSION', '1.0.1' );
 define( 'F64RAQ_OPTION', 'f64raq_settings' );
 define( 'F64RAQ_STATUS', 'quote-request' );
 
